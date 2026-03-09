@@ -3,14 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="pageTests.LoginPageTest">
+      <class name="com.assetz.tests.retailer.GetInTouchTest">
         <methods>
-          <include name="beforeEachTest"/>
-          <include name="configureAppium"/>
+          <include name="QueryFlow"/>
+          <include name="RaiseQueryInApp"/>
+          <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="validateLoginProcess"/>
         </methods>
-      </class> <!-- pageTests.LoginPageTest -->
+      </class> <!-- com.assetz.tests.retailer.GetInTouchTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
